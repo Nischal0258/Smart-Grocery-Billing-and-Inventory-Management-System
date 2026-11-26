@@ -1,0 +1,26 @@
+id,name,categoryCode,basePrice,stockQuantity,lowStockThreshold,extraParam1,extraParam2
+P101,Amul Taaza Milk 500ml,PERISHABLE,28.00,0,15,2026-10-09,
+P102,Fresh Farm Brown Eggs 6pk,PERISHABLE,48.00,29,10,2026-10-13,
+P103,Britannia Brown Bread 400g,PERISHABLE,45.00,22,8,2026-10-11,
+P104,Mother Dairy Paneer 200g,PERISHABLE,90.00,18,5,2026-10-12,
+P105,Amul Salted Butter 100g,PERISHABLE,56.00,48,12,2027-01-07,
+P201,Maggi 2-Minute Noodles 70g,PACKAGED,14.00,114,25,70.0,
+P202,Aashirvaad Shudh Chakki Atta 5kg,PACKAGED,275.00,31,10,5000.0,
+P203,Tata Salt Iodized 1kg,PACKAGED,25.00,79,20,1000.0,
+P204,Fortune Sunlite Refined Oil 1L,PACKAGED,145.00,32,10,910.0,
+P205,Parle-G Gold Biscuits 1kg,PACKAGED,120.00,59,15,1000.0,
+P301,Coca-Cola 750ml PET,BEVERAGE,40.00,50,15,750.0,true
+P302,Real Mixed Fruit Juice 1L,BEVERAGE,115.00,28,8,1000.0,false
+P303,Bisleri Mineral Water 1L,BEVERAGE,20.00,100,25,1000.0,false
+P304,Red Bull Energy Drink 250ml,BEVERAGE,125.00,24,6,250.0,true
+P401,Vim Dishwash Gel 500ml,HOUSEHOLD,95.00,39,10,false,
+P402,Surf Excel Matic Front Load 2kg,HOUSEHOLD,460.00,20,5,true,
+P403,Harpic Disinfectant Cleaner 1L,HOUSEHOLD,175.00,22,6,true,
+P404,Godrej aer Pocket Bathroom 10g,HOUSEHOLD,60.00,43,12,false,
+P501,Dettol Original Soap 125g x 3,PERSONAL_CARE,145.00,30,8,Dettol,
+P502,Colgate MaxFresh Toothpaste 150g,PERSONAL_CARE,98.00,49,12,Colgate,
+P503,Head & Shoulders Shampoo 340ml,PERSONAL_CARE,280.00,18,5,P&G,
+P601,Fresh Farm Tomatoes (Kg),WEIGHED_PRODUCE,35.00,77,15,0.05,false;Local Mandi
+P602,Shimla Royal Apples (Kg),WEIGHED_PRODUCE,180.00,43,10,0.05,true;Shimla
+P603,Robusta Ripe Bananas (Kg),WEIGHED_PRODUCE,48.00,60,12,0.02,false;Andhra Farm
+P505,Festive Dry Fruit Gift Hamper,HOUSEHOLD,1499.00,0,2,false,

@@ -1,0 +1,24 @@
+# Compiled binaries and class files
+bin/
+*.class
+sources.txt
+
+# Generated receipts (keep directory structure with .gitkeep)
+receipts/*.txt
+receipts/*.bin
+!receipts/.gitkeep
+
+# H2 database lock, trace, and runtime files
+*.trace.db
+*.lock.db
+data/*.mv.db
+
+# OS and IDE temporary files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
